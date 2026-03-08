@@ -1,0 +1,53 @@
+<!-- CABECERA / NAV -->
+<header class="topbar">
+  <div class="brand" (click)="router.navigate(['/'])">
+    <span class="brand-zh">我的中文词典</span>
+    <span class="brand-es">Mi Diccionario de Chino</span>
+  </div>
+
+  <nav class="nav">
+    <button class="nav-btn" (click)="router.navigate(['/'])">Home</button>
+  </nav>
+</header>
+
+
+<main class="page">
+  <h2 class="title">{{ category | titlecase }}</h2>
+
+  <div class="actions">
+    <button class="primary" (click)="goStudy()">Modo estudio (flashcards)</button>
+    <button class="primary outline" (click)="goExam()">Modo examen</button>
+  </div>
+
+  <h3>Palabras</h3>
+
+  <table class="tbl">
+    <thead>
+      <tr>
+        <th>Español</th>
+        <th>Pinyin</th>
+        <th>Hanzi</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let w of words">
+        <td>{{ w.spanish }}</td>
+        <td>{{ w.pinyin }}</td>
+        <td class="hanzi">{{ w.hanzi }}</td>
+        <td>
+          <button class="danger ghost" (click)="remove(w)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Añadir palabra</h3>
+  <form (ngSubmit)="add()" class="add-form">
+    <input [(ngModel)]="spanish" name="spanish" placeholder="Español" />
+    <input [(ngModel)]="pinyin"  name="pinyin"  placeholder="Pinyin (con tonos)" />
+    <input [(ngModel)]="hanzi"   name="hanzi"   placeholder="汉字 / Hanzi" />
+    <button type="submit" class="accent">Añadir</button>
+  </form>
+</main>
+``

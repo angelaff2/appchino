@@ -1,0 +1,105 @@
+<!-- TOPBAR -->
+<!-- CABECERA / NAV -->
+<header class="topbar">
+  <div class="brand" (click)="router.navigate(['/'])">
+    <span class="brand-zh">我的中文词典</span>
+    <span class="brand-es">Mi Diccionario de Chino</span>
+  </div>
+
+  <nav class="nav">
+    <button class="nav-btn" (click)="router.navigate(['/'])">Home</button>
+    <button class="nav-btn" [routerLink]="['/category', category]">Volver</button>
+  </nav>
+</header>
+
+<main class="page">
+  <h2 class="title">{{ category | titlecase }}</h2>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div><strong>Pregunta</strong> {{ index + 1 }} / {{ questions.length }}</div>
+    <div><strong>Aciertos</strong> {{ correctCount }}</div>
+  </div>
+
+  <!-- PREGUNTA ACTUAL -->
+  <div *ngIf="index < questions.length; else summary" class="exam-card">
+
+    <div class="exam-prompt">
+      {{ q.prompt }}
+    </div>
+
+    <!-- MULTIPLE CHOICE -->
+    <div *ngIf="q.type === 'mc'" class="mc-box">
+      <button
+        *ngFor="let opt of q.options"
+        class="mc-option"
+        [class.selected]="opt === selected"
+        [class.correct]="checked && opt.correct"
+        [class.incorrect]="checked && opt === selected && !opt.correct"
+        (click)="choose(opt)"
+        [disabled]="checked"
+      >
+        {{ opt.label }}
+      </button>
+    </div>
+
+    <!-- INPUT QUESTION -->
+    <div *ngIf="q.type === 'input'" class="input-box">
+      <input
+        [(ngModel)]="typed"
+        [disabled]="checked"
+        placeholder="Escribe el pinyin aquí"
+      />
+
+      <div *ngIf="checked" class="input-feedback">
+        <p *ngIf="stripTones(typed) === stripTones(q.correct.pinyin)" class="ok">
+          ✔ Correcto
+        </p>
+        <p *ngIf="stripTones(typed) !== stripTones(q.correct.pinyin)" class="ko">
+          ❌ Incorrecto &nbsp; | &nbsp;
+          <strong>{{ q.correct.pinyin }}</strong> ({{ q.correct.hanzi }})
+        </p>
+      </div>
+    </div>
+
+    <!-- BOTONES -->
+    <div class="actions">
+      <button
+        class="primary outline"
+        (click)="check()"
+        [disabled]="checked || (q.type === 'mc' && !selected) || (q.type === 'input' && !typed)"
+      >
+        Comprobar
+      </button>
+
+      <button class="primary" (click)="next()" [disabled]="!checked">
+        Siguiente
+      </button>
+    </div>
+
+  </div>
+
+  <!-- RESUMEN -->
+  <ng-template #summary>
+    <div class="summary">
+      <h3>Resultado final</h3>
+      <p>Aciertos: {{ correctCount }} / {{ questions.length }}</p>
+
+      <ul class="summary-list">
+        <li *ngFor="let a of answered">
+          <span [class.ok]="a.ok" [class.ko]="!a.ok">
+            {{ a.ok ? '✔' : '✘' }}
+          </span>
+          {{ a.q.correct.spanish }} — 
+          {{ a.q.correct.hanzi }} / {{ a.q.correct.pinyin }}
+        </li>
+      </ul>
+
+      <div class="actions">
+        <button class="primary" (click)="restart()">Repetir todo</button>
+        <button class="primary outline" (click)="retryWrong()">Repetir fallos</button>
+      </div>
+    </div>
+  </ng-template>
+
+</main>

@@ -1,0 +1,24 @@
+<div class="home-container">
+
+  <div class="header-banner">
+    <div class="banner-title zh">我的中文词典</div>
+    <div class="banner-sub es">Mi Diccionario de Chino</div>
+  </div>
+
+  <h1 class="title es">Mis Categorías</h1>
+  <div class="divider"></div>
+
+  <div class="grid">
+    <div
+      class="card card-red"
+      *ngFor="let cat of categories"
+      [routerLink]="['/category', cat]"
+    >
+      <div class="card-knot"></div>
+      <div class="card-icon">{{ getIcon(cat) }}</div>
+      <div class="cat-name es">{{ cat | titlecase }}</div>
+      <div class="card-knot bottom"></div>
+    </div>
+  </div>
+  
+</div>

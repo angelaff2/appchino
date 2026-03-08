@@ -1,0 +1,278 @@
+/* ====== Layout general ====== */
+:host {
+  display: block;
+  --red: #b30000;
+  --red-2: #d40000;
+  --gold: #d4a017;
+  --gold-2: #ffcc4d;
+  --paper: #f9f4e8;
+  --ink: #2b1600;
+  --soft: #fff7e6;
+  --white: #ffffff;
+  background: var(--paper);
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: "Merriweather", serif;
+}
+
+/* ====== Cabecera / Topbar ====== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 18px;
+  background: linear-gradient(90deg, var(--red), var(--red-2));
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 4px 12px rgba(0,0,0,.18);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.brand-zh {
+  font-size: 20px;
+  color: var(--gold-2);
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.brand-es {
+  font-size: 12px;
+  color: #fff4d6;
+  opacity: .9;
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+}
+
+/* Botones de navegación */
+.nav-btn {
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.25);
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .2s ease;
+  backdrop-filter: blur(2px);
+}
+.nav-btn:hover { background: rgba(255,255,255,.22); }
+
+/* ====== Contenido ====== */
+.page {
+  max-width: 980px;
+  margin: 20px auto;
+  padding: 0 16px 24px;
+}
+
+/* Acciones superiores */
+.actions {
+  margin: 10px 0 16px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Botones primarios modernos */
+.primary {
+  background: var(--red);
+  color: #fff;
+  border: 1px solid var(--red);
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .2s ease;
+  font-weight: 600;
+}
+.primary:hover { background: var(--red-2); border-color: var(--red-2); }
+
+/* Variante outline */
+.primary.outline {
+  background: transparent;
+  color: var(--red);
+  border: 2px solid var(--red);
+}
+.primary.outline:hover { color: #fff; background: var(--red); }
+
+/* ====== Tabla ====== */
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,.08);
+}
+
+.tbl thead th {
+  background: #ffe7c2;
+  padding: 12px;
+  text-align: left;
+  border-bottom: 2px solid #f3d19a;
+  font-size: 15px;
+}
+
+.tbl tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #f2e2c4;
+  vertical-align: middle;
+}
+
+.tbl tbody tr:hover { background: #fff9ee; }
+
+.hanzi {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--red);
+}
+
+/* Botón eliminar */
+.danger {
+  background: #fff1f1;
+  color: #a00000;
+  border: 1px solid #ffb4b4;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .2s ease;
+}
+.danger:hover { background: #ffd6d6; }
+
+/* ====== Formulario de alta ====== */
+.add-form {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 10px;
+}
+
+.add-form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d7c8a7;
+  background: #fffdf8;
+  font-size: 14px;
+  transition: .2s ease;
+}
+.add-form input:focus {
+  outline: none;
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px rgba(212,160,23,.18);
+}
+
+/* Botón añadir */
+.accent {
+  background: var(--gold);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: .2s ease;
+}
+.accent:hover { background: var(--gold-2); }
+
+
+/* =======================================================
+   📱 ESTILOS MÓVILES (max-width: 600px)
+   Compacta topbar, botones, tabla y formulario
+   ======================================================= */
+@media (max-width: 600px) {
+
+  /* -------- TOPBAR -------- */
+  .topbar {
+    flex-direction: column;
+    padding: 8px 10px;
+    gap: 6px;
+  }
+
+  .brand-zh {
+    font-size: 16px;
+    letter-spacing: 1px;
+  }
+
+  .brand-es {
+    font-size: 10px;
+  }
+
+  .nav {
+    gap: 6px;
+  }
+
+  .nav-btn {
+    padding: 4px 9px;
+    font-size: 12px;
+    border-radius: 6px;
+  }
+
+  /* -------- PAGE -------- */
+  .page {
+    padding: 0 10px 20px;
+  }
+
+  /* -------- ACCIONES -------- */
+  .actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .primary,
+  .primary.outline {
+    padding: 8px 10px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+  /* -------- TABLA -------- */
+  .tbl {
+    font-size: 13px;
+    box-shadow: none;  /* menos pesado en móvil */
+  }
+
+  .tbl thead th {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .tbl tbody td {
+    padding: 8px;
+  }
+
+  .hanzi {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .danger {
+    padding: 4px 8px;
+    font-size: 12px;
+    border-radius: 6px;
+  }
+
+  /* -------- FORMULARIO -------- */
+  .add-form {
+    grid-template-columns: 1fr;  /* UNA COLUMNA EN MÓVIL */
+    gap: 8px;
+  }
+
+  .add-form input {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .accent {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+}

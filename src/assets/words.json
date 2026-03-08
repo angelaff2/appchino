@@ -1,0 +1,818 @@
+[
+  {
+    "spanish": "padre (papá)",
+    "pinyin": "bàba",
+    "hanzi": "爸爸",
+    "category": "familia"
+  },
+  {
+    "spanish": "madre (mamá)",
+    "pinyin": "māma",
+    "hanzi": "妈妈",
+    "category": "familia"
+  },
+  {
+    "spanish": "padres",
+    "pinyin": "fùmǔ",
+    "hanzi": "父母",
+    "category": "familia"
+  },
+  {
+    "spanish": "hermano mayor",
+    "pinyin": "gēge",
+    "hanzi": "哥哥",
+    "category": "familia"
+  },
+  {
+    "spanish": "hermano menor",
+    "pinyin": "dìdi",
+    "hanzi": "弟弟",
+    "category": "familia"
+  },
+  {
+    "spanish": "hermana mayor",
+    "pinyin": "jiějie",
+    "hanzi": "姐姐",
+    "category": "familia"
+  },
+  {
+    "spanish": "hermana menor",
+    "pinyin": "mèimei",
+    "hanzi": "妹妹",
+    "category": "familia"
+  },
+  {
+    "spanish": "abuelo paterno",
+    "pinyin": "yéye",
+    "hanzi": "爷爷",
+    "category": "familia"
+  },
+  {
+    "spanish": "abuela paterna",
+    "pinyin": "nǎinai",
+    "hanzi": "奶奶",
+    "category": "familia"
+  },
+  {
+    "spanish": "abuelo materno",
+    "pinyin": "wàigōng",
+    "hanzi": "外公",
+    "category": "familia"
+  },
+  {
+    "spanish": "abuela materna",
+    "pinyin": "wàipó",
+    "hanzi": "外婆",
+    "category": "familia"
+  },
+  {
+    "spanish": "hijo",
+    "pinyin": "érzi",
+    "hanzi": "儿子",
+    "category": "familia"
+  },
+  {
+    "spanish": "hija",
+    "pinyin": "nǚ’ér",
+    "hanzi": "女儿",
+    "category": "familia"
+  },
+  {
+    "spanish": "hijos / niños",
+    "pinyin": "háizi",
+    "hanzi": "孩子",
+    "category": "familia"
+  },
+  {
+    "spanish": "familia (las personas de mi familia)",
+    "pinyin": "jiārén",
+    "hanzi": "家人",
+    "category": "familia"
+  },
+  {
+    "spanish": "familia (hogar/familia en general)",
+    "pinyin": "jiā",
+    "hanzi": "家",
+    "category": "familia"
+  },
+
+  
+{
+    "spanish": "cero",
+    "pinyin": "líng",
+    "hanzi": "零",
+    "category": "numeros"
+  },
+  {
+    "spanish": "uno",
+    "pinyin": "yī",
+    "hanzi": "一",
+    "category": "numeros"
+  },
+  {
+    "spanish": "dos",
+    "pinyin": "èr",
+    "hanzi": "二",
+    "category": "numeros"
+  },
+  {
+    "spanish": "tres",
+    "pinyin": "sān",
+    "hanzi": "三",
+    "category": "numeros"
+  },
+  {
+    "spanish": "cuatro",
+    "pinyin": "sì",
+    "hanzi": "四",
+    "category": "numeros"
+  },
+  {
+    "spanish": "cinco",
+    "pinyin": "wǔ",
+    "hanzi": "五",
+    "category": "numeros"
+  },
+  {
+    "spanish": "seis",
+    "pinyin": "liù",
+    "hanzi": "六",
+    "category": "numeros"
+  },
+  {
+    "spanish": "siete",
+    "pinyin": "qī",
+    "hanzi": "七",
+    "category": "numeros"
+  },
+  {
+    "spanish": "ocho",
+    "pinyin": "bā",
+    "hanzi": "八",
+    "category": "numeros"
+  },
+  {
+    "spanish": "nueve",
+    "pinyin": "jiǔ",
+    "hanzi": "九",
+    "category": "numeros"
+  },
+  {
+    "spanish": "diez",
+    "pinyin": "shí",
+    "hanzi": "十",
+    "category": "numeros"
+  },
+  {
+  "spanish": "pequeño",
+  "pinyin": "xiǎo",
+  "hanzi": "小",
+  "category": "tamaños"
+    },
+    {
+    "spanish": "mediano",
+    "pinyin": "zhōng",
+    "hanzi": "中",
+    "category": "tamaños"
+    },
+    {
+    "spanish": "grande",
+    "pinyin": "dà",
+    "hanzi": "大",
+    "category": "tamaños"
+    },
+    {
+  "spanish": "sol",
+  "pinyin": "tàiyáng",
+  "hanzi": "太阳",
+  "category": "elementos"
+},
+{
+  "spanish": "boca",
+  "pinyin": "kǒu",
+  "hanzi": "口",
+  "category": "elementos"
+},
+{
+  "spanish": "montaña",
+  "pinyin": "shān",
+  "hanzi": "山",
+  "category": "elementos"
+},
+{
+  "spanish": "fuego",
+  "pinyin": "huǒ",
+  "hanzi": "火",
+  "category": "elementos"
+},
+{
+  "spanish": "ojo",
+  "pinyin": "yǎnjing",
+  "hanzi": "眼睛",
+  "category": "elementos"
+},
+{
+  "spanish": "luna",
+  "pinyin": "yuèliang",
+  "hanzi": "月亮",
+  "category": "elementos"
+},
+{
+  "spanish": "cielo",
+  "pinyin": "tiān",
+  "hanzi": "天",
+  "category": "elementos"
+},
+{
+  "spanish": "coca-cola",
+  "pinyin": "kěkǒukělè",
+  "hanzi": "可口可乐",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "café",
+  "pinyin": "kāfēi",
+  "hanzi": "咖啡",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "leche",
+  "pinyin": "niúnǎi",
+  "hanzi": "牛奶",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "té",
+  "pinyin": "chá",
+  "hanzi": "茶",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "cerveza",
+  "pinyin": "píjiǔ",
+  "hanzi": "啤酒",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "vino",
+  "pinyin": "pútaojiǔ",
+  "hanzi": "葡萄酒",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "agua",
+  "pinyin": "shuǐ",
+  "hanzi": "水",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "hamburguesa",
+  "pinyin": "hànbǎo",
+  "hanzi": "汉堡",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "pasta",
+  "pinyin": "yìdàlìmiàn",
+  "hanzi": "意大利面",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "arroz (cocido)",
+  "pinyin": "mǐfàn",
+  "hanzi": "米饭",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "tallarines",
+  "pinyin": "miàntiáo",
+  "hanzi": "面条",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "beber",
+  "pinyin": "hē",
+  "hanzi": "喝",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "comer",
+  "pinyin": "chī",
+  "hanzi": "吃",
+  "category": "comidas y bebidas"
+},
+{
+  "spanish": "repasar",
+  "pinyin": "fùxí",
+  "hanzi": "复习",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "querer",
+  "pinyin": "yào",
+  "hanzi": "要",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "desear",
+  "pinyin": "xiǎng",
+  "hanzi": "想",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "pensar",
+  "pinyin": "xiǎng",
+  "hanzi": "想",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "salir",
+  "pinyin": "chū",
+  "hanzi": "出",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "escuchar",
+  "pinyin": "tīng",
+  "hanzi": "听",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "llamarse",
+  "pinyin": "jiào",
+  "hanzi": "叫",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "decir",
+  "pinyin": "shuō",
+  "hanzi": "说",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "hablar",
+  "pinyin": "shuōhuà",
+  "hanzi": "说话",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "amar",
+  "pinyin": "ài",
+  "hanzi": "爱",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "gustar",
+  "pinyin": "xǐhuān",
+  "hanzi": "喜欢",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "tener",
+  "pinyin": "yǒu",
+  "hanzi": "有",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "ser / estar",
+  "pinyin": "shì",
+  "hanzi": "是",
+  "category": "verbos básicos"
+},
+{
+  "spanish": "no tener",
+  "pinyin": "méiyǒu",
+  "hanzi": "没有",
+  "category": "verbos básicos"
+},
+
+
+
+{
+  "spanish": "persona",
+  "pinyin": "rén",
+  "hanzi": "人",
+  "category": "identidad y relaciones"
+},
+{
+  "spanish": "hombre",
+  "pinyin": "nánrén",
+  "hanzi": "男人",
+  "category": "identidad y relaciones"
+},
+{
+  "spanish": "mujer",
+  "pinyin": "nǚrén",
+  "hanzi": "女人",
+  "category": "identidad y relaciones"
+},
+{
+  "spanish": "amigo",
+  "pinyin": "péngyǒu",
+  "hanzi": "朋友",
+  "category": "identidad y relaciones"
+},
+{
+  "spanish": "novio / novia",
+  "pinyin": "nán péngyǒu / nǚ péngyǒu",
+  "hanzi": "男朋友 / 女朋友",
+  "category": "identidad y relaciones"
+},
+{
+  "spanish": "esposo / esposa",
+  "pinyin": "zhàngfu / qīzi",
+  "hanzi": "丈夫 / 妻子",
+  "category": "identidad y relaciones"
+},
+{
+  "spanish": "nombre",
+  "pinyin": "míngzi",
+  "hanzi": "名字",
+  "category": "identidad y relaciones"
+},
+{
+  "spanish": "apellido",
+  "pinyin": "xìng",
+  "hanzi": "姓",
+  "category": "identidad y relaciones"
+},
+
+{
+  "spanish": "no",
+  "pinyin": "bù",
+  "hanzi": "不",
+  "category": "disculpas y respuestas"
+},
+{
+  "spanish": "sí",
+  "pinyin": "shì / duì",
+  "hanzi": "是 / 对",
+  "category": "disculpas y respuestas"
+},
+{
+  "spanish": "lo siento / perdón",
+  "pinyin": "duìbuqǐ",
+  "hanzi": "对不起",
+  "category": "disculpas y respuestas"
+},
+{
+  "spanish": "no te preocupes",
+  "pinyin": "bié dānxīn",
+  "hanzi": "别担心",
+  "category": "disculpas y respuestas"
+},
+{
+  "spanish": "no pasa nada",
+  "pinyin": "méi guānxi",
+  "hanzi": "没关系",
+  "category": "disculpas y respuestas"
+},
+{
+  "spanish": "de nada",
+  "pinyin": "bú kèqi",
+  "hanzi": "不客气",
+  "category": "disculpas y respuestas"
+},
+{
+  "spanish": "por favor",
+  "pinyin": "qǐng",
+  "hanzi": "请",
+  "category": "disculpas y respuestas"
+},
+{
+  "spanish": "adiós",
+  "pinyin": "zàijiàn",
+  "hanzi": "再见",
+  "category": "disculpas y respuestas"
+},
+{
+  "spanish": "gracias",
+  "pinyin": "xièxie",
+  "hanzi": "谢谢",
+  "category": "disculpas y respuestas"
+},
+
+
+{
+  "spanish": "este",
+  "pinyin": "zhè",
+  "hanzi": "这",
+  "category": "demostrativos"
+},
+{
+  "spanish": "ese / aquel",
+  "pinyin": "nà",
+  "hanzi": "那",
+  "category": "demostrativos"
+},
+{
+  "spanish": "aquí",
+  "pinyin": "zhèli",
+  "hanzi": "这里",
+  "category": "demostrativos"
+},
+{
+  "spanish": "ahí",
+  "pinyin": "nàli",
+  "hanzi": "那里",
+  "category": "demostrativos"
+},
+{
+  "spanish": "esto",
+  "pinyin": "zhège",
+  "hanzi": "这个",
+  "category": "demostrativos"
+},
+{
+  "spanish": "eso",
+  "pinyin": "nàge",
+  "hanzi": "那个",
+  "category": "demostrativos"
+},
+{
+  "spanish": "estos",
+  "pinyin": "zhèxiē",
+  "hanzi": "这些",
+  "category": "demostrativos"
+},
+{
+  "spanish": "esos",
+  "pinyin": "nàxiē",
+  "hanzi": "那些",
+  "category": "demostrativos"
+},
+
+{
+  "spanish": "qué",
+  "pinyin": "shénme",
+  "hanzi": "什么",
+  "category": "preguntas"
+},
+{
+  "spanish": "cuándo",
+  "pinyin": "shénme shíhou",
+  "hanzi": "什么时候",
+  "category": "preguntas"
+},
+{
+  "spanish": "dónde",
+  "pinyin": "nǎlǐ / nǎr",
+  "hanzi": "哪里 / 哪儿",
+  "category": "preguntas"
+},
+{
+  "spanish": "quién",
+  "pinyin": "shéi / shuí",
+  "hanzi": "谁",
+  "category": "preguntas"
+},
+{
+  "spanish": "cuál",
+  "pinyin": "nǎ",
+  "hanzi": "哪",
+  "category": "preguntas"
+},
+{
+  "spanish": "por qué",
+  "pinyin": "wèishénme",
+  "hanzi": "为什么",
+  "category": "preguntas"
+},
+{
+  "spanish": "cómo",
+  "pinyin": "zěnme",
+  "hanzi": "怎么",
+  "category": "preguntas"
+},
+{
+  "spanish": "cuánto / cuántos",
+  "pinyin": "duōshao",
+  "hanzi": "多少",
+  "category": "preguntas"
+},
+{
+  "spanish": "cuántos (cantidad pequeña)",
+  "pinyin": "jǐ",
+  "hanzi": "几",
+  "category": "preguntas"
+},
+
+
+{
+  "spanish": "yo",
+  "pinyin": "wǒ",
+  "hanzi": "我",
+  "category": "pronombres personales"
+},
+{
+  "spanish": "tú",
+  "pinyin": "nǐ",
+  "hanzi": "你",
+  "category": "pronombres personales"
+},
+{
+  "spanish": "él",
+  "pinyin": "tā",
+  "hanzi": "他",
+  "category": "pronombres personales"
+},
+{
+  "spanish": "ella",
+  "pinyin": "tā",
+  "hanzi": "她",
+  "category": "pronombres personales"
+},
+{
+  "spanish": "ello / neutro",
+  "pinyin": "tā",
+  "hanzi": "它",
+  "category": "pronombres personales"
+},
+{
+  "spanish": "nosotros",
+  "pinyin": "wǒmen",
+  "hanzi": "我们",
+  "category": "pronombres personales"
+},
+{
+  "spanish": "vosotros",
+  "pinyin": "nǐmen",
+  "hanzi": "你们",
+  "category": "pronombres personales"
+},
+{
+  "spanish": "ellos",
+  "pinyin": "tāmen",
+  "hanzi": "他们",
+  "category": "pronombres personales"
+},
+{
+  "spanish": "ellas",
+  "pinyin": "tāmen",
+  "hanzi": "她们",
+  "category": "pronombres personales"
+},
+
+
+
+{
+  "spanish": "país",
+  "pinyin": "guójiā",
+  "hanzi": "国家",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "nacionalidad",
+  "pinyin": "guójí",
+  "hanzi": "国籍",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "idioma",
+  "pinyin": "yǔyán",
+  "hanzi": "语言",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "china / chino (persona)",
+  "pinyin": "Zhōngguórén",
+  "hanzi": "中国人",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "chino (idioma)",
+  "pinyin": "Zhōngwén / Hànyǔ",
+  "hanzi": "中文 / 汉语",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "italia",
+  "pinyin": "Yìdàlì",
+  "hanzi": "意大利",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "italiano/a (persona)",
+  "pinyin": "Yìdàlìrén",
+  "hanzi": "意大利人",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "italiano (idioma)",
+  "pinyin": "Yìdàlìyǔ",
+  "hanzi": "意大利语",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "españa",
+  "pinyin": "Xībānyá",
+  "hanzi": "西班牙",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "español/a (persona)",
+  "pinyin": "Xībānyárén",
+  "hanzi": "西班牙人",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "español (idioma)",
+  "pinyin": "Xībānyáyǔ",
+  "hanzi": "西班牙语",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "estados unidos",
+  "pinyin": "Měiguó",
+  "hanzi": "美国",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "estadounidense",
+  "pinyin": "Měiguórén",
+  "hanzi": "美国人",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "inglés (idioma)",
+  "pinyin": "Yīngyǔ",
+  "hanzi": "英语",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "inglaterra",
+  "pinyin": "Yīngguó",
+  "hanzi": "英国",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "argentino/a",
+  "pinyin": "Āgēntíngrén",
+  "hanzi": "阿根廷人",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "argentina",
+  "pinyin": "Āgēntíng",
+  "hanzi": "阿根廷",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "japón",
+  "pinyin": "Rìběn",
+  "hanzi": "日本",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "japonés/a (persona)",
+  "pinyin": "Rìběnrén",
+  "hanzi": "日本人",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "japonés (idioma)",
+  "pinyin": "Rìyǔ",
+  "hanzi": "日语",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "francia",
+  "pinyin": "Fàguó",
+  "hanzi": "法国",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "francés/a (persona)",
+  "pinyin": "Fàguórén",
+  "hanzi": "法国人",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "francés (idioma)",
+  "pinyin": "Fǎyǔ",
+  "hanzi": "法语",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "alemania",
+  "pinyin": "Déguó",
+  "hanzi": "德国",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "alemán/a (persona)",
+  "pinyin": "Déguórén",
+  "hanzi": "德国人",
+  "category": "países y nacionalidades"
+},
+{
+  "spanish": "alemán (idioma)",
+  "pinyin": "Déyǔ",
+  "hanzi": "德语",
+  "category": "países y nacionalidades"
+}
+
+
+
+
+]

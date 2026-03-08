@@ -1,0 +1,161 @@
+.home-container {
+
+  width: 100%;
+  margin: 0 auto;
+  padding: 0px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🎌 ENCABEZADO ESTILO CHINO */
+.header-banner {
+  width: 100%;
+  margin: 0;
+  padding: 30px 0;
+  background: linear-gradient(to right, #8b0000, #d40000, #8b0000);
+  text-align: center;
+  color: gold;
+  border-bottom: 5px solid gold;
+  border-radius: 0;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+.banner-title {
+  font-size: 34px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.banner-sub {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* 🧧 PROVERBIO */
+.proverbio-box {
+  margin: 0 auto 25px auto;
+  background: #fff5e6;
+  border-left: 6px solid #d4a017;
+  border-right: 6px solid #d4a017;
+  padding: 15px 25px;
+  border-radius: 10px;
+  text-align: center;
+  width: fit-content;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.proverbio-hanzi {
+  font-size: 32px;
+  font-weight: 700;
+  color: #b30000;
+}
+
+.proverbio-pinyin {
+  font-size: 15px;
+  color: #4d8c57;
+  margin-top: 2px;
+}
+
+.proverbio-meaning {
+  font-size: 13px;
+  margin-top: 5px;
+  color: #5a3b00;
+}
+
+/* 🧧 TÍTULO */
+.title {
+  font-size: 28px;
+  text-align: center;
+  color: #5a2600;
+  margin-bottom: 25px;
+}
+
+
+/* 🧧 TARJETAS DE CATEGORÍAS */
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+
+.card {
+  width: 190px;
+  height: 150px;
+  background: #b30000;
+  border: 3px solid #d4a017;
+  border-radius: 14px;
+  box-shadow: 0 0 0 3px #b30000 inset, 
+              0 8px 15px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.25s ease;
+  position: relative;
+  font-weight: bold;
+}
+
+/* esquinas estilo pergamino chino */
+.card::before,
+.card::after {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border: 3px solid #b30000;
+  background: #fff4dd;
+}
+
+.card::before {
+  top: -8px;
+  left: -8px;
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.card::after {
+  bottom: -8px;
+  right: -8px;
+  border-left: 0;
+  border-top: 0;
+}
+
+/* Hover rojizo brillante */
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  background: #ffe9c2;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a1204;
+
+  box-shadow: 0 14px 25px rgba(0,0,0,0.25);
+}
+
+/* Icono */
+.card-icon {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+/* Nombre categoría */
+.cat-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffe9c2;
+}
+
+
+/* Texto más oscuro cuando haces hover sobre la tarjeta */
+.card:hover .cat-name.es {
+  color: #b30000; /* dorado oscuro / marrón chino */
+}
+
+.divider {
+  width: 200px;
+  height: 4px;
+  margin: 10px auto 20px auto;
+  background: linear-gradient(to right, transparent, #b30000, transparent);
+}
+

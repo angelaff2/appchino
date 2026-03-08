@@ -1,0 +1,69 @@
+[
+{
+    "spanish": "cero",
+    "pinyin": "líng",
+    "hanzi": "零",
+    "category": "numeros"
+  },
+  {
+    "spanish": "uno",
+    "pinyin": "yī",
+    "hanzi": "一",
+    "category": "numeros"
+  },
+  {
+    "spanish": "dos",
+    "pinyin": "èr",
+    "hanzi": "二",
+    "category": "numeros"
+  },
+  {
+    "spanish": "tres",
+    "pinyin": "sān",
+    "hanzi": "三",
+    "category": "numeros"
+  },
+  {
+    "spanish": "cuatro",
+    "pinyin": "sì",
+    "hanzi": "四",
+    "category": "numeros"
+  },
+  {
+    "spanish": "cinco",
+    "pinyin": "wǔ",
+    "hanzi": "五",
+    "category": "numeros"
+  },
+  {
+    "spanish": "seis",
+    "pinyin": "liù",
+    "hanzi": "六",
+    "category": "numeros"
+  },
+  {
+    "spanish": "siete",
+    "pinyin": "qī",
+    "hanzi": "七",
+    "category": "numeros"
+  },
+  {
+    "spanish": "ocho",
+    "pinyin": "bā",
+    "hanzi": "八",
+    "category": "numeros"
+  },
+  {
+    "spanish": "nueve",
+    "pinyin": "jiǔ",
+    "hanzi": "九",
+    "category": "numeros"
+  },
+  {
+    "spanish": "diez",
+    "pinyin": "shí",
+    "hanzi": "十",
+    "category": "numeros"
+  }
+
+]

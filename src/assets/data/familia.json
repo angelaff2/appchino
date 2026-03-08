@@ -1,0 +1,97 @@
+[
+  {
+    "spanish": "padre (papá)",
+    "pinyin": "bàba",
+    "hanzi": "爸爸",
+    "category": "familia"
+  },
+  {
+    "spanish": "madre (mamá)",
+    "pinyin": "māma",
+    "hanzi": "妈妈",
+    "category": "familia"
+  },
+  {
+    "spanish": "padres",
+    "pinyin": "fùmǔ",
+    "hanzi": "父母",
+    "category": "familia"
+  },
+  {
+    "spanish": "hermano mayor",
+    "pinyin": "gēge",
+    "hanzi": "哥哥",
+    "category": "familia"
+  },
+  {
+    "spanish": "hermano menor",
+    "pinyin": "dìdi",
+    "hanzi": "弟弟",
+    "category": "familia"
+  },
+  {
+    "spanish": "hermana mayor",
+    "pinyin": "jiějie",
+    "hanzi": "姐姐",
+    "category": "familia"
+  },
+  {
+    "spanish": "hermana menor",
+    "pinyin": "mèimei",
+    "hanzi": "妹妹",
+    "category": "familia"
+  },
+  {
+    "spanish": "abuelo paterno",
+    "pinyin": "yéye",
+    "hanzi": "爷爷",
+    "category": "familia"
+  },
+  {
+    "spanish": "abuela paterna",
+    "pinyin": "nǎinai",
+    "hanzi": "奶奶",
+    "category": "familia"
+  },
+  {
+    "spanish": "abuelo materno",
+    "pinyin": "wàigōng",
+    "hanzi": "外公",
+    "category": "familia"
+  },
+  {
+    "spanish": "abuela materna",
+    "pinyin": "wàipó",
+    "hanzi": "外婆",
+    "category": "familia"
+  },
+  {
+    "spanish": "hijo",
+    "pinyin": "érzi",
+    "hanzi": "儿子",
+    "category": "familia"
+  },
+  {
+    "spanish": "hija",
+    "pinyin": "nǚ’ér",
+    "hanzi": "女儿",
+    "category": "familia"
+  },
+  {
+    "spanish": "hijos / niños",
+    "pinyin": "háizi",
+    "hanzi": "孩子",
+    "category": "familia"
+  },
+  {
+    "spanish": "familia (las personas de mi familia)",
+    "pinyin": "jiārén",
+    "hanzi": "家人",
+    "category": "familia"
+  },
+  {
+    "spanish": "familia (hogar/familia en general)",
+    "pinyin": "jiā",
+    "hanzi": "家",
+    "category": "familia"
+  }]

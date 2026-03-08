@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MiDiccionarioChino</string>
+    <string name="title_activity_main">MiDiccionarioChino</string>
+    <string name="package_name">com.angela.app</string>
+    <string name="custom_url_scheme">com.angela.app</string>
+</resources>

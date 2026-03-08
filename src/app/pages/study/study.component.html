@@ -1,0 +1,49 @@
+<!-- CABECERA / NAV -->
+<header class="topbar">
+  <div class="brand" (click)="router.navigate(['/'])">
+    <span class="brand-zh">我的中文词典</span>
+    <span class="brand-es">Mi Diccionario de Chino</span>
+  </div>
+
+  <nav class="nav">
+    <button class="nav-btn" (click)="router.navigate(['/'])">Home</button>
+    <button class="nav-btn" [routerLink]="['/category', category]">Volver</button>
+  </nav>
+</header>
+
+
+<main class="page">
+  <h2 class="title">Estudio — {{ category | titlecase }}</h2>
+
+  <!-- MODO DE ESTUDIO -->
+  <div class="modes">
+    <button class="mode-btn" [class.active]="studyMode === 'es-first'" (click)="studyMode = 'es-first'">
+      Español → 汉字 + Pinyin
+    </button>
+
+    <button class="mode-btn" [class.active]="studyMode === 'zh-first'" (click)="studyMode = 'zh-first'">
+      汉字 + Pinyin → Español
+    </button>
+
+    <button class="mode-btn" [class.active]="studyMode === 'only-zh'" (click)="studyMode = 'only-zh'">
+      Solo 汉字
+    </button>
+
+    <button class="mode-btn shuffle" [class.active]="shuffleMode" (click)="toggleShuffle()">
+      🔀 Shuffle
+    </button>
+  </div>
+
+  <!-- TARJETA -->
+  <div class="card" (click)="flip()">
+    <div *ngIf="!showBack" class="front">{{ front }}</div>
+    <div *ngIf="showBack" class="back">{{ back }}</div>
+  </div>
+
+  <!-- NAVEGACIÓN -->
+  <div class="nav-buttons">
+    <button class="primary outline" (click)="prev()">Anterior</button>
+    <span>{{ index + 1 }} / {{ words.length }}</span>
+    <button class="primary" (click)="next()">Siguiente</button>
+  </div>
+</main>
